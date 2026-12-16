@@ -686,3 +686,10 @@ body::before { content: none !important; display: none !important; }
   }
   .platform-diagram figcaption span:last-child { border-bottom: 0; }
 }
+
+
+/* Keep the homepage hero artwork level in both language versions. */
+.platform-diagram,
+.platform-diagram:hover {
+  transform: none !important;
+}
